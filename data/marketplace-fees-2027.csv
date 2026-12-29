@@ -1,0 +1,7 @@
+channel,referral_or_transaction_pct,payment_processing_pct,fixed_fee_usd,notable_2027_rule
+Amazon FBA (US),15.0,0.0,0.00,Jan 15 2027 4 Bulky / 6 Oversize tiers + 3.5% fuel surcharge
+TikTok Shop (US),6.0,0.0,0.00,Standard 6% (5% pre-owned/fine jewelry); 2026 promos expired Dec 31 2026
+TikTok Shop (UK),9.0,0.0,0.00,Standard 9% referral + creator affiliate %
+Etsy (US Standard),6.5,3.0,0.45,$0.20 listing + $0.25 Etsy Payments US fixed fee
+Etsy (US Offsite Ads >$10K),6.5,3.0,0.45,Mandatory 12% Offsite Ads fee on attributed orders
+Shopify Payments (US DTC),0.0,2.9,0.30,Basic plan card processing + app/ad CPA costs

@@ -1,0 +1,5 @@
+inventory_age,standard_jan_sep_usd_per_cuft,bulky_oversize_jan_sep_usd_per_cuft,q4_addon_standard_usd,q4_addon_bulky_usd,effective_date
+0-180 days,0.78,0.56,1.62,0.84,2027-02-01
+181-270 days,2.78,2.56,1.62,0.84,2027-02-01
+271-365 days,6.68,6.46,1.62,0.84,2027-02-01
+366+ days,7.68,7.46,1.62,0.84,2027-02-01
