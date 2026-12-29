@@ -4,6 +4,11 @@ Open-source **2027** reference rate tables (CSV) and a formula-driven **Excel / 
 
 Maintained by **[MarginVerge](https://marginverge.com/)** — 100% free, zero-signup interactive calculators updated for published 2027 schedules.
 
+## Quick Start (Google Sheets — No Download Needed)
+
+- **Open & Make a Copy:** [2027 E-Commerce Fee Calculator (Google Sheets)](https://docs.google.com/spreadsheets/d/11ON0J1u-7fH3ZYfsUaa7WukSokDaAglla9BbJg6dBoE/copy)
+- **Interactive Web Calculators (Zero Signup):** [marginverge.com](https://marginverge.com/)
+
 ## What's Included
 
 - **`2027-ecommerce-fee-calculator.xlsx`** (Excel & Google Sheets compatible, 4 tabs):
