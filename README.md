@@ -8,6 +8,30 @@ Maintained by **[MarginVerge](https://marginverge.com/)** — 100% free, zero-si
 
 - **Open & Make a Copy:** [2027 E-Commerce Fee Calculator (Google Sheets)](https://docs.google.com/spreadsheets/d/11ON0J1u-7fH3ZYfsUaa7WukSokDaAglla9BbJg6dBoE/copy)
 - **Interactive Web Calculators (Zero Signup):** [marginverge.com](https://marginverge.com/)
+- **Live Remote MCP Server (Zero-Auth, Streamable HTTP):** `https://marginverge.com/mcp`
+
+## Connect Your AI Agent (Free Remote MCP Server)
+
+No API key, no signup, no local install required. Point **Claude Desktop**, **Cursor**, **ChatGPT Connectors**, or any MCP client to our public HTTP endpoint:
+
+```json
+{
+  "mcpServers": {
+    "marginverge-2027-fees": {
+      "url": "https://marginverge.com/mcp"
+    }
+  }
+}
+```
+
+**Discovery card:** [`https://marginverge.com/.well-known/mcp.json`](https://marginverge.com/.well-known/mcp.json)
+
+**5 Exposed Tools:**
+1. `compare_2027_marketplace_fees` — Amazon FBA (Jan 15, 2027 + 3.5% US fuel surcharge), TikTok Shop (US 6% / UK 9% + creator %), Etsy (listing + 6.5% txn + processing + 12%/15% Offsite Ads), and Shopify DTC side-by-side.
+2. `calculate_2027_dim_weight` — Jan 15, 2027 Amazon US FBA size tiers (Small/Med/Large/XL Bulky + handling flags), UPS/FedEx/DHL (`÷139`), and **USPS 1,728 in³ cutoff** (`÷166` only above 1 ft³).
+3. `calculate_2027_fba_storage_and_low_inv` — Feb 1, 2027 unified monthly storage tiers (`0–180d`, `181–270d`, `271–365d`, `366+d`, Q4 add-on, Apparel) + `<28-day` Low-Inventory-Level Fee exposure.
+4. `calculate_break_even_roas` — Pre-ad contribution margin, Break-Even ROAS, Break-Even ACoS %, Max CPA, and target-margin ROAS.
+5. `calculate_2027_landed_cost` — FOB-to-warehouse landed unit cost with international freight, HS duty/tariffs, customs brokerage, insurance, and UK/EU VAT.
 
 ## What's Included
 

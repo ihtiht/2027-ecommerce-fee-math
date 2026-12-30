@@ -1,0 +1,21 @@
+{
+  "name": "marginverge-2027-ecommerce-fees",
+  "displayName": "MarginVerge — 2027 E-Commerce Profit & Fee Calculator",
+  "version": "2.9.5",
+  "description": "Free, zero-auth remote MCP server for verified 2027 e-commerce fee math: Amazon FBA (Jan 15 & Feb 1, 2027), TikTok Shop US/UK, Etsy US/UK (incl. Offsite Ads), Shopify DTC, USPS 1,728 in³ DIM weight, Break-Even ROAS/ACoS, and Landed Cost/Tariffs.",
+  "homepage": "https://marginverge.com",
+  "repository": "https://github.com/ihtiht/2027-ecommerce-fee-math",
+  "license": "MIT",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://marginverge.com/mcp"
+  },
+  "auth": "none",
+  "tools": [
+    "compare_2027_marketplace_fees",
+    "calculate_2027_dim_weight",
+    "calculate_2027_fba_storage_and_low_inv",
+    "calculate_break_even_roas",
+    "calculate_2027_landed_cost"
+  ]
+}
