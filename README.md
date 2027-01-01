@@ -1,5 +1,7 @@
 # 2027 E-Commerce Fee Math & Profit Calculator Templates
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ihtiht-2027-ecommerce-fee-math-f265f979/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ihtiht-2027-ecommerce-fee-math-f265f979)
+
 Open-source **2027** reference rate tables (CSV) and a formula-driven **Excel / Google Sheets workbook** (`2027-ecommerce-fee-calculator.xlsx`) for Amazon FBA, TikTok Shop (US/UK), Etsy, Shopify, USPS/UPS/FedEx DIM weight, landed import costs, and break-even ROAS.
 
 Maintained by **[MarginVerge](https://marginverge.com/)** — 100% free, zero-signup interactive calculators updated for published 2027 schedules.
